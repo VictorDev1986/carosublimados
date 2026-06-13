@@ -1,0 +1,12 @@
+<svg width="220" height="80" viewBox="0 0 220 80" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ec4899"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" rx="16" ry="16" width="60" height="60" fill="url(#gradDark)"/>
+  <text x="40" y="48" text-anchor="middle" font-family="Arial" font-size="28" fill="#fff" font-weight="bold">CS</text>
+  <text x="85" y="38" font-family="Arial" font-size="20" fill="#ffffff" font-weight="700">Caro</text>
+  <text x="85" y="58" font-family="Arial" font-size="20" fill="#ec4899" font-weight="700">Sublimados</text>
+</svg>
